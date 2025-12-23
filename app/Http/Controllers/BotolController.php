@@ -4,7 +4,7 @@ namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
 
-class CobaController extends Controller
+class BotolController extends Controller
 {
     public function botolminum()
     {
